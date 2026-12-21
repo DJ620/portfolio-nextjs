@@ -6,7 +6,7 @@ import { roboto } from "../../../public/Assets/Fonts";
 import JobTitle from "./JobTitle";
 
 const Resume = () => {
-  const [currentJob, setCurrentJob] = useState<string>("Pocket Pitch");
+  const [currentJob, setCurrentJob] = useState<string>("InvestCloud");
 
   const handleChangeJob = (company: string) => {
     if (currentJob === company) {
