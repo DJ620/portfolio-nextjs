@@ -25,7 +25,7 @@ const Landing = () => {
               DANIEL (DJ) HERSH
             </p>
             <p className="text-2xl sm:text-4xl md:text-3xl lg:text-4xl font-bold text-neutral-800 xl:text-5xl 2xl:text-6xl sm:text-nowrap">
-              Software Engineer
+              Senior Front End Developer
             </p>
             <div className="mt-5 text-lg h-20 w-[90vw] md:w-[460px] md:mt-20 md:h-auto xl:text-xl 2xl:text-2xl 2xl:w-[650px] xl:w-[550px] mx-auto">
               <TypeAnimation
