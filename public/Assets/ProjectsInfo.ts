@@ -1,8 +1,5 @@
 import mattress from "../images/projects/mattress.png";
-import codequiz from "../images/projects/code-quiz.png";
-import planner from "../images/projects/daily-planner.png";
 import episorder from "../images/projects/episorder.png";
-import todolist from "../images/projects/todolist.png";
 import wordle from "../images/projects/wordle.png";
 
 export const projectsInfo = [
@@ -47,22 +44,6 @@ export const projectsInfo = [
     //     tech: ["Express", "Express Handlebars", "MySQL", "jQuery", "Bootstrap"]
     // },
     {
-        name: "Code Quiz",
-        deployed: "https://dj620.github.io/code-quiz/",
-        image: codequiz,
-        repo: "https://github.com/DJ620/code-quiz",
-        description: "This is a multiple choice coding quiz I built early in my coding bootcamp. You have 1 minute to answer as many multiple choice questions as you can, and get the chance to add your score to the high-score board.",
-        tech: ["Vanilla JavaScript", "Bootstrap"]
-    },
-    {
-        name: "Daily Planner",
-        deployed: "https://dj620.github.io/plan-your-day-efficiently/",
-        image: planner,
-        repo: "https://github.com/DJ620/plan-your-day-efficiently",
-        description: "This is a daily planner application. It displays normal working hours, with a color-code showing the current hour of the day. Users can create and delete daily events or tasks into any hour block.",
-        tech: ["Moments.js", "jQuery", "Bootstrap"]
-    },
-    {
         name: "Episorder",
         deployed: "https://dj620.github.io/episorder/",
         image: episorder,
@@ -70,12 +51,4 @@ export const projectsInfo = [
         description: "This is a web application that allows users to choose any number of tv shows, and sort their episodes based on air date. I created this app so that fans of franchise's such as CW's super hero shows can easily figure out what order to watch episodes while staying on the correct timeline.",
         tech: ["EpisoDate API", "Bootstrap", "jQuery"]
     },
-    {
-        name: "React To Do List",
-        deployed: "https://dj620.github.io/1hour-to-do-list/",
-        image: todolist,
-        repo: "https://github.com/DJ620/1hour-to-do-list",
-        description: "This is a simple to do list application I created to practice my skills in React. It can handle full CRUD (Create, Read, Update, Delete) functionality, and was built to be mobile-responsive.",
-        tech: ["React", "Local Storage", "Bootstrap"]
-    }
 ];
