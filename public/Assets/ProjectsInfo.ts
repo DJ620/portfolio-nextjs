@@ -1,11 +1,8 @@
 import mattress from "../images/projects/mattress.png";
-import rainshine from "../images/projects/rain-shine.png";
 import codequiz from "../images/projects/code-quiz.png";
 import planner from "../images/projects/daily-planner.png";
 import episorder from "../images/projects/episorder.png";
 import todolist from "../images/projects/todolist.png";
-import bookTracker from "../images/projects/book-tracker.png";
-import tvtracker from "../images/projects/tvtracker.png";
 import wordle from "../images/projects/wordle.png";
 
 export const projectsInfo = [
@@ -16,22 +13,6 @@ export const projectsInfo = [
         repo: "https://github.com/DJ620/wordle",
         description: "This is my rendition of the classic game 'Wordle,' developed entirely from scratch without relying on any tutorials or guides. In my Wordle app, users can enjoy the daily challenge of guessing the secret word, shared among all players and changing every day. Additionally, players can immerse themselves in 'Endless' mode, starting with a 3-letter word and progressing with each correct guess to longer words for an ever-increasing challenge. To add a personal touch, users have the option to create their custom Wordle challenges, where they choose the word and set the number of guesses for their challenger. A unique URL is then generated for easy sharing with friends or family. Experience the joy of word guessing and challenge your friends with my custom Wordle app!",
         tech: ["React", "Vite", "Redux", "Tailwind", "Framer-Motion", "React-Confetti", "React-Icons"]
-    },
-    {
-        name: "BingeTrack",
-        deployed: "https://bingetrack.netlify.app/",
-        image: tvtracker,
-        repo: "https://github.com/DJ620/BingeTrack",
-        description: "This is a mobile-responsive React web application I built that allows users to track the TV shows they watch. It utilizes the TV Maze API to gather information on any show a user chooses, and keeps track of what episodes have and have not been watched. Once a show is in a user's Library, it automatically lets them know if they have a new episode available for the show, if it is up to date, or if the user has not started watching the show. You can create your own account, or use the demo account (username: demo, password: demo123)",
-        tech: ["React", "Redux", "Express", "MongoDB", "Mongoose", "Node", "Axios", "Passport", "JSONwebtoken", "React-Bootstrap"]
-    },
-    {
-        name: "StoryShelf",
-        deployed: "https://story-shelf.netlify.app",
-        image: bookTracker,
-        repo: "https://github.com/DJ620/StoryShelf",
-        description: "StoryShelf is an application I built to track reading progress. It uses the Google Books API to grab the data of any book, and allows you to log all of your reading sessions, including how much of the book you read, how long you read for, any quotes you want to jot down, and you can add your own notes.",
-        tech: ["React", "Express", "MongoDB", "Mongoose", "Node", "JSONWebtoken", "React-Bootstrap", "Google Books API", "Axios", "Passport"]
     },
     // {
     //     name: "Store Front",
@@ -56,14 +37,6 @@ export const projectsInfo = [
         repo: "https://github.com/DJ620/sell-more-mattresses",
         description: "This is a mobile-responsive webpage built for the company 'Sell More Mattresses'. I sought out the opportunity to work on a real world website for an existing business, and partnered with a web designer to create the page. The designer provided me with a wireframe, which I used to then build the actual site.",
         tech: ["Bootstrap", "EmailJS", "Twitter API"]
-    },
-    {
-        name: "RainShine",
-        deployed: "https://dj620.github.io/rain-shine/",
-        image: rainshine,
-        repo: "https://github.com/DJ620/rain-shine",
-        description: "This is a weather application that allows a user to get the current weather conditions, as well as a 5-day forecast for any city. Each city searched will be saved to the page, or can be removed by clicking the delete button.",
-        tech: ["OpenWeather API", "jQuery", "Bootstrap"]
     },
     // {
     //     name: "Build-A-Burger",
