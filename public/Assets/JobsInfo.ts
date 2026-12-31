@@ -7,7 +7,8 @@ export const jobs = [
         "InvestCloud is a global company specializing in digital platforms that enable the development of financial solutions, pre-integrated into the Cloud. The company offers on-demand client experiences and intuitive operations solutions using an ever-expanding library of modular apps, resulting in powerful products",
       description: "I led a remote team of seven developers aimed at enhancing project deliverables for the seamless introduction of digital financial platforms for elite clientele. I cultivated robust partnerships with business analysts and clients, crafting and deploying effective Software as a Service (SaaS) system solutions for optimized performance. I revolutionized development workflows through the adoption of CI/CD pipelines, streamlining project execution and feature deployment. I elevated user interface designs, introducing intuitive portal features to enhance end-user satisfaction and engagement.",
       bullets: [
-        "Led the self-directed trading team of 7 developers through multiple successful go-lives with 3+ clients.",
+        "Led a team of 7 developers through multiple successful go-lives with 3+ clients.",
+        "Moved to the self-directed trading team in 2024 as its sole developer.",
         "Built new portal features, styled UI elements and resolved bugs on schedule.",
         "Mentored developers to deepen their knowledge of the company's proprietary software.",
       ],
